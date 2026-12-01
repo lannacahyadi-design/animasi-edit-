@@ -1,0 +1,21 @@
+STUDIO ANIMASI SAKU
+
+PASANG DI HP LAIN
+1. Ekstrak ZIP ini, lalu unggah isinya (index.html, sw.js, manifest.webmanifest, dua ikon) ke
+   tempat hosting HTTPS, dengan cara yang sama seperti aplikasi kasir Anda.
+   Contoh gratis: Netlify Drop, Cloudflare Pages, GitHub Pages.
+2. Buka alamat webnya di Chrome HP.
+3. Ketuk menu titik tiga, lalu Instal aplikasi (atau Tambahkan ke layar utama).
+Catatan: membuka index.html langsung dari penyimpanan HP tidak bisa diinstal, harus lewat alamat HTTPS.
+
+PINDAH PEKERJAAN ANTAR HP
+Tab Proyek > Cadangkan ke file. Di HP lain: Proyek > Buka cadangan.
+
+ALUR PAKAI
+1. Tab Suara: rekam atau pilih file dialog.
+2. Tab Gambar/Layer: gambar tiap bagian tokoh, atau + Gambar PNG dari galeri.
+   Potong gambar dengan Lasso simpan, Lasso buang, Hapus area, atau Hapus latar otomatis.
+3. Tab Layer: beri huruf Grup yang sama untuk bagian satu tokoh. Simpan di tab Pustaka.
+4. Tab Adegan: buat adegan, lalu Panggil tokoh dari Pustaka.
+5. Tab Gerak: ketuk gambar untuk memilih, geser. Pindahkan slider waktu lalu geser lagi untuk keyframe.
+6. Tab Teks: subtitle. Tab Proyek: Ekspor video.
